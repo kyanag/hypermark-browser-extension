@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HyperMark</title>
+</head>
+<body>
+  <div id="app">
+    <div id="url-display"></div>
+    <div class="btn-row">
+      <button id="blocklist-btn" class="btn-primary"><span id="blocklist-btn-text">加载中...</span><span id="blocklist-btn-domain"></span></button>
+      <button id="advanced-btn" class="btn-secondary">高级</button>
+    </div>
+    <div id="advanced-section" class="hidden">
+      <div class="input-row">
+        <input type="text" id="blocklist-input" placeholder="*.example.com" />
+        <button id="add-btn" class="btn-small">添加</button>
+      </div>
+    </div>
+    <div id="blocklist-section">
+      <div id="blocklist-header">在以下站点不显示浮动按钮</div>
+      <div id="blocklist-items"></div>
+    </div>
+    <button id="admin-btn" class="btn-link">管理页面</button>
+  </div>
+  <script type="module" src="./popup.ts"></script>
+</body>
+</html>

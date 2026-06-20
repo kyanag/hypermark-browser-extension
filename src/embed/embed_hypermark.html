@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HyperMark 收藏夹</title>
+</head>
+<body>
+  <div class="d-flex flex-column vh-100">
+    <!-- 头部 -->
+    <div class="p-3 border-bottom bg-light">
+      <div class="fw-semibold">📂 收藏夹</div>
+      <div class="small text-muted mt-1" id="siteInfo">加载中...</div>
+    </div>
+
+    <!-- 筛选区域 -->
+    <div class="p-3 border-bottom d-flex flex-column gap-2">
+      <input type="text" id="keywordInput" placeholder="关键字搜索 (回车筛选)" class="form-control form-control-sm">
+      <select id="routeSelect" class="form-select form-select-sm">
+        <option value="">全部路由</option>
+      </select>
+    </div>
+
+    <!-- 内容区 -->
+    <div class="flex-grow-1 overflow-auto p-3" id="content">
+      <div class="text-center text-muted py-5">加载中...</div>
+    </div>
+
+    <!-- 底部操作 -->
+    <div class="d-flex gap-2 p-3 border-top bg-light">
+      <button id="refreshBtn" class="btn btn-outline-secondary btn-sm flex-fill">🔄 刷新</button>
+      <button id="manageBtn" class="btn btn-outline-secondary btn-sm flex-fill">⚙️ 管理</button>
+    </div>
+  </div>
+
+  <script src="./embed_hypermark.ts" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>域名映射</title>
+</head>
+<body>
+  <div class="header">
+    <h3>域名映射</h3>
+    <button class="close-btn" id="close-btn" title="关闭">×</button>
+  </div>
+
+  <div class="source-domain">
+    <label>当前域名</label>
+    <div class="domain" id="source-domain">-</div>
+  </div>
+
+  <div id="site-list-container">
+    <div class="loading">加载中...</div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="manual-input">
+    <label>手动输入目标域名</label>
+    <div class="input-row">
+      <input type="text" id="manual-domain" placeholder="例如: example.com" />
+      <button id="submit-btn">映射</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script type="module" src="./domain-select.ts"></script>
+</body>
+</html>
